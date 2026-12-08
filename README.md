@@ -43,13 +43,13 @@ jitendra-portfolio/
 ├── index.html
 ├── package.json
 └── vite.config.js
-
 ```
 
 ---
 
-Local SetUp:
+## Local Setup
 
+```bash
 # Clone the repository
 git clone [https://github.com/BellamkondaJitendraGopi/MyPortfolio.git](https://github.com/BellamkondaJitendraGopi/MyPortfolio.git)
 
@@ -61,31 +61,13 @@ npm install
 
 # Start the development server
 npm run dev
+```
 
+---
 
-Connect:
+## Connect
 
-Portfolio: jitendra-gopi-bellamkonda.vercel.app
-
-GitHub: github.com/BellamkondaJitendraGopi
-
-LinkedIn: linkedin.com/in/bellamkonda-jitendra-gopi
-
-Email: 2200031918cseh@gmail.com
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- **Portfolio:** [jitendra-gopi-bellamkonda.vercel.app](https://jitendra-gopi-bellamkonda.vercel.app/)
+- **GitHub:** [github.com/BellamkondaJitendraGopi](https://github.com/BellamkondaJitendraGopi)
+- **LinkedIn:** [linkedin.com/in/bellamkonda-jitendra-gopi](https://linkedin.com/in/bellamkonda-jitendra-gopi)
+- **Email:** 2200031918cseh@gmail.com
