@@ -1,16 +1,90 @@
-# React + Vite
+# Jitendra Gopi Bellamkonda — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal developer portfolio showcasing my full-stack software engineering projects, DevOps/AIOps capstone work, technical skills, academic background, and industry certifications.
 
-Currently, two official plugins are available:
+**Live Site:** [https://jitendra-gopi-bellamkonda.vercel.app/](https://jitendra-gopi-bellamkonda.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3 (Custom Properties)
+- **Animations & Icons:** Framer Motion, Lucide React, React Icons
+- **Build & Tooling:** Vite, ESLint
+- **Deployment:** Vercel (CI/CD via GitHub)
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Key Features
+
+- **Responsive Dark & Light Theme:** Custom CSS variable theme system with persistent theme switching and smooth scrolling navigation.
+- **Interactive Skill Filtering:** Filterable technical stack across Backend & Data, Frontend, Cloud & DevOps, and Development Tools.
+- **Featured Engineering Projects:** Showcases **CampusConnect-AIOps** (CI/CD failure prediction with Jenkins, Random Forest, and SHAP), **CampusConnect**, **ArtVista**, and this portfolio with direct GitHub links.
+- **Academic & Credential Timeline:** Highlights B.Tech CSE (Software Modelling & DevOps) at KL University along with verified **AWS**, **Red Hat**, **Multicloud**, and **Automation Anywhere** credentials.
+- **Direct Contact Workflow:** Integrated contact form and direct links to email, GitHub, and LinkedIn.
+
+---
+
+## Project Structure
+
+```text
+jitendra-portfolio/
+├── public/
+│   └── favicon.svg          # Custom JG. brand favicon
+├── src/
+│   ├── assets/              # Profile headshot and static assets
+│   ├── components/          # Reusable UI components (Navbar, etc.)
+│   ├── sections/            # Page sections (Hero, About, Skills, Projects, Education, Certifications, Contact, Footer)
+│   ├── styles/              # Modular section-specific CSS files
+│   ├── App.jsx              # Root layout and theme state
+│   ├── App.css              # Core layout and hero styles
+│   ├── index.css            # Global CSS variables and reset
+│   └── main.jsx             # React entry point
+├── index.html
+├── package.json
+└── vite.config.js
+
+
+
+
+Local SetUp:
+
+# Clone the repository
+git clone [https://github.com/BellamkondaJitendraGopi/MyPortfolio.git](https://github.com/BellamkondaJitendraGopi/MyPortfolio.git)
+
+# Navigate to the project directory
+cd MyPortfolio
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+
+
+Connect:
+
+Portfolio: jitendra-gopi-bellamkonda.vercel.app
+
+GitHub: github.com/BellamkondaJitendraGopi
+
+LinkedIn: linkedin.com/in/bellamkonda-jitendra-gopi
+
+Email: 2200031918cseh@gmail.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
