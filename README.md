@@ -44,8 +44,9 @@ jitendra-portfolio/
 ├── package.json
 └── vite.config.js
 
+```
 
-
+---
 
 Local SetUp:
 
