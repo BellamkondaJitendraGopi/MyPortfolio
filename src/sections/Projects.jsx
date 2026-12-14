@@ -51,12 +51,12 @@ const projects = [
       'Persistent recruitment and application tracking backed by MySQL',
     ],
     status: 'Full-Stack Web App',
-    github: 'https://github.com/BellamkondaJitendraGopi?tab=repositories',
-    linkLabel: 'Explore Repositories on GitHub',
+    github: 'https://github.com/BellamkondaJitendraGopi/CampusConnect-Placement_Management_System',
+    linkLabel: 'View Repository on GitHub',
   },
   {
     number: '03',
-    title: 'ArtVista',
+    title: 'ArtVerse',
     category: 'Online Art Gallery Platform',
     description:
       'A team-based full-stack web application for showcasing and exploring artwork through an interactive digital gallery.',
@@ -75,8 +75,8 @@ const projects = [
       'MySQL integration for artwork catalog and user workflows',
     ],
     status: 'Full-Stack Web App',
-    github: 'https://github.com/BellamkondaJitendraGopi?tab=repositories',
-    linkLabel: 'Explore Repositories on GitHub',
+    github: 'https://github.com/BellamkondaJitendraGopi/JFSDArtVerse',
+    linkLabel: 'View Repository on GitHub',
   },
   {
     number: '04',
@@ -97,8 +97,8 @@ const projects = [
       'Fast development and production bundling powered by Vite',
     ],
     status: 'Frontend Web App',
-    github: 'https://github.com/BellamkondaJitendraGopi?tab=repositories',
-    linkLabel: 'Explore Repositories on GitHub',
+    github: 'https://github.com/BellamkondaJitendraGopi/BellamkondaJitendraGopi',
+    linkLabel: 'View Repository on GitHub',
   },
 ];
 
