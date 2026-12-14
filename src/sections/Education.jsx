@@ -16,7 +16,7 @@ const education = [
     location: 'Vaddeswaram, Andhra Pradesh',
     duration: '2022 – 2026',
     specialization: 'Software Modelling and DevOps',
-    score: 'CGPA: 9.42',
+    score: 'CGPA: 9.47',
     icon: GraduationCap
   },
   {
